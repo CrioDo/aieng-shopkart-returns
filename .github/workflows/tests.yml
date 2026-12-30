@@ -1,0 +1,18 @@
+# Runs the tests on every pull request. A failing test fails the job, and the pull request's check turns red.
+name: tests
+
+on:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: pip install pytest
+      - name: Run the tests
+        run: python -m pytest -q
