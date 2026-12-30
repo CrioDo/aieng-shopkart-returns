@@ -1,6 +1,6 @@
 [
-  {"order_id": "48213", "customer": "Asha", "item": "Phone case", "sku": "PC-118", "ordered_on": "2027-03-03", "delivered_on": "2027-03-10"},
-  {"order_id": "48322", "customer": "Nisha", "item": "Headphones", "sku": "HP-220", "ordered_on": "2027-03-01", "delivered_on": "2027-03-04"},
-  {"order_id": "48417", "customer": "Vikram", "item": "Cotton kurta", "sku": "KU-305", "ordered_on": "2027-03-05", "delivered_on": "2027-03-08"},
-  {"order_id": "48529", "customer": "Meena", "item": "Steel water bottle", "sku": "WB-410", "ordered_on": "2027-03-12", "delivered_on": null}
+  {"order_id": "48213", "customer": "Asha", "item": "Phone case", "sku": "PC-118", "ordered_on": "2027-03-03", "delivered_on": "2027-03-10", "final_sale": false},
+  {"order_id": "48322", "customer": "Nisha", "item": "Headphones", "sku": "HP-220", "ordered_on": "2027-03-01", "delivered_on": "2027-03-04", "final_sale": false},
+  {"order_id": "48417", "customer": "Vikram", "item": "Cotton kurta", "sku": "KU-305", "ordered_on": "2027-03-05", "delivered_on": "2027-03-08", "final_sale": false},
+  {"order_id": "48529", "customer": "Meena", "item": "Steel water bottle", "sku": "WB-410", "ordered_on": "2027-03-12", "delivered_on": null, "final_sale": false}
 ]
