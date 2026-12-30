@@ -6,7 +6,7 @@ RETURN_DAYS = 10
 
 def last_return_day(order):
     """The last day the customer can start a return."""
-    return order.ordered_on + timedelta(days=RETURN_DAYS)
+    return order.delivered_on + timedelta(days=RETURN_DAYS)
 
 
 def can_return(order, today):
