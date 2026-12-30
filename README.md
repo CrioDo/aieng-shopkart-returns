@@ -3,7 +3,9 @@
 A tiny class repository for AIENG-204, Session 8. Everything in it is made up for class: ShopKart, its customers and
 its orders.
 
-ShopKart's rule: an item can be returned within 10 days of delivery.
+ShopKart's rule: an item can be returned within 10 days of delivery. A final-sale item (marked on the order, as the
+terms the customer bought under) can't be returned because the customer changed their mind, but if it arrives
+damaged it can still be returned within 10 days of delivery, like any other item.
 
 | File | What it does |
 |---|---|

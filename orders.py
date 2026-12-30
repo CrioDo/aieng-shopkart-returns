@@ -15,6 +15,7 @@ class Order:
     sku: str                    # the product's code in catalog.py
     ordered_on: date
     delivered_on: date | None   # None: not delivered yet
+    final_sale: bool = False    # bought as final sale: no change-of-mind returns (damaged items still can be)
 
 
 def load_orders(path=ORDERS_FILE):
@@ -29,6 +30,7 @@ def load_orders(path=ORDERS_FILE):
             sku=row["sku"],
             ordered_on=date.fromisoformat(row["ordered_on"]),
             delivered_on=date.fromisoformat(delivered) if delivered else None,
+            final_sale=row.get("final_sale", False),
         )
     return orders
 
